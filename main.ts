@@ -1,5 +1,11 @@
 import { languages as rawData } from '@codemirror/language-data';
+import { html } from '@codemirror/lang-html';
 import { MarkEdit } from 'markedit-api';
+
+// MarkEdit bundles a lightweight HTML language, override it with the full version
+if (typeof MarkEdit.overrideHTMLLanguage === 'function') {
+  MarkEdit.overrideHTMLLanguage(html);
+}
 
 const languages = rawData.filter(language => {
   // HTML and Markdown are built-in languages

@@ -818,9 +818,9 @@ lightningcss@^1.32.0:
     lightningcss-win32-arm64-msvc "1.32.0"
     lightningcss-win32-x64-msvc "1.32.0"
 
-"markedit-api@https://github.com/MarkEdit-app/MarkEdit-api#v0.29.0":
-  version "0.29.0"
-  resolved "https://github.com/MarkEdit-app/MarkEdit-api#744abd40d0b1f116909f4320e108903342e31bd6"
+"markedit-api@https://github.com/MarkEdit-app/MarkEdit-api#v0.30.0":
+  version "0.30.0"
+  resolved "https://github.com/MarkEdit-app/MarkEdit-api#7b977ce308b57d4a9201147201e2db0394c638d3"
 
 "markedit-vite@https://github.com/MarkEdit-app/MarkEdit-vite#v0.5.0":
   version "0.4.0"
