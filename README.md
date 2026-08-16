@@ -4,6 +4,6 @@ Code block highlighting for [MarkEdit](https://github.com/MarkEdit-app/MarkEdit)
 
 ## Installation
 
-Copy [dist/markedit-language-data.js](dist/markedit-language-data.js?raw=true) to `~/Library/Containers/app.cyan.markedit/Data/Documents/scripts/`.
+Install this extension from the [MarkEdit Extension Registry](https://markedit-app.github.io/extensions/#markedit-language-data).
 
 You can also run `yarn install && yarn build` to build and deploy the script.
